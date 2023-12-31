@@ -1,0 +1,147 @@
+* {
+    color: gray
+}
+
+header {
+    background-image: url("grille.png");
+}
+
+h2 {
+    font-family: 'Oswald', sans-serif;
+}
+
+.wrapper1 {
+    width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-gap: 20px;
+}
+
+.logo,
+.hotels,
+.restaurants,
+.services,
+.activites,
+.plus {
+    font-family: 'Oswald', sans-serif;
+}
+
+.logo {
+    grid-column: 1/2;
+}
+
+.hotels {
+    grid-column: 2/2;
+
+
+}
+
+.restaurants {
+    grid-column: 3/3;
+}
+
+.services {
+    grid-column: 4/4;
+}
+
+.activites {
+    grid-column: 5/5;
+}
+
+.plus {
+    grid-column: 6/6;
+}
+
+#video {
+    margin: 30px;
+}
+
+.list {
+    list-style-type: none;
+}
+
+#titleh {
+    border-bottom: 8px solid orangered;
+}
+
+#titler {
+    border-bottom: 8px solid orange;
+}
+
+#titles {
+    border-bottom: 8px solid green;
+}
+
+#titlea {
+    border-bottom: 8px solid blue;
+}
+
+#titlep {
+    border-bottom: 8px solid purple;
+}
+
+#video {
+    display: flex;
+    justify-content: center;
+}
+
+.wrapper2 {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    width: 1200px;
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    
+}
+
+.pub ,
+.lplus{
+    font-style: italic;
+    color: gray;
+    font-size: 0.9em;
+}
+.act{
+    color: orange;
+}
+
+#golf {
+
+    border-style: groove;
+    border-color: gainsboro;
+}
+
+
+.grille {
+    background-image: url("grille.png");
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family : 'Droid', serif;
+    font-style: italic;
+    font-weight: bold;
+}
+
+.ttcontacts{
+    background-image: url("grille.png");
+}
+
+.wrapper3{
+    width: 1200px;
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.cl{
+    float:left
+}
+footer{
+    display:flex;
+    justify-content: space-between;
+}
